@@ -30,3 +30,7 @@ libretranslate-gui = "libretranslate_gui.main:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/se.danielnylander.LibreTranslateAssistant.svg"]
+"share/applications" = ["data/se.danielnylander.LibreTranslateAssistant.desktop"]
