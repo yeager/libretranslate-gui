@@ -31,9 +31,9 @@ class LibreTranslateApp(Adw.Application):
     def __init__(self):
         super().__init__(
             application_id="se.danielnylander.LibreTranslateAssistant",
-        GLib.set_application_name(_("LibreTranslate Assistant"))
             flags=Gio.ApplicationFlags.DEFAULT_FLAGS,
         )
+        GLib.set_application_name(_("LibreTranslate Assistant"))
         about_action = Gio.SimpleAction.new("about", None)
         about_action.connect("activate", self._on_about)
         self.add_action(about_action)

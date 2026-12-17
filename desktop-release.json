@@ -1,0 +1,12 @@
+{
+  "name": "libretranslate-gui",
+  "version": "0.2.8",
+  "module": "libretranslate_gui",
+  "python_path": "src",
+  "entry": "libretranslate_gui.main:main",
+  "icon": "se.danielnylander.LibreTranslateAssistant",
+  "description": "GTK4/Adwaita translation assistant using LibreTranslate API",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
